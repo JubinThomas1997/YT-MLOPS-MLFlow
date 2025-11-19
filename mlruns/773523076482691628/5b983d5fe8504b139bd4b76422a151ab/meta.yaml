@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/773523076482691628/5b983d5fe8504b139bd4b76422a151ab/artifacts
+end_time: 1763571121024
+entry_point_name: ''
+experiment_id: '773523076482691628'
+lifecycle_stage: active
+run_id: 5b983d5fe8504b139bd4b76422a151ab
+run_name: classy-ox-460
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763571120425
+status: 3
+tags: []
+user_id: Justin Thomas

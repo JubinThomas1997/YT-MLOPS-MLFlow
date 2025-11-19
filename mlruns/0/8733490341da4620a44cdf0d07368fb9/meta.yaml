@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/8733490341da4620a44cdf0d07368fb9/artifacts
+end_time: 1763569737460
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8733490341da4620a44cdf0d07368fb9
+run_name: youthful-grub-185
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763569735015
+status: 3
+tags: []
+user_id: Justin Thomas

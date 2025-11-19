@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/732038264746690850/b97f4d0fe3d346d780a1f557ee5c3c07/artifacts
+end_time: 1763575497150
+entry_point_name: ''
+experiment_id: '732038264746690850'
+lifecycle_stage: active
+run_id: b97f4d0fe3d346d780a1f557ee5c3c07
+run_name: resilient-crane-430
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763575478896
+status: 3
+tags: []
+user_id: Justin Thomas

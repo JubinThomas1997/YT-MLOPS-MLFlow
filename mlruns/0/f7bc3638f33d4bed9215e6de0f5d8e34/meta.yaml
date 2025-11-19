@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/f7bc3638f33d4bed9215e6de0f5d8e34/artifacts
+end_time: 1763570032962
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f7bc3638f33d4bed9215e6de0f5d8e34
+run_name: exultant-snake-189
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763570030584
+status: 3
+tags: []
+user_id: Justin Thomas

@@ -1,0 +1,9 @@
+digest: 9b22db7d
+name: dataset
+profile: '{"features_shape": [18, 13], "features_size": 234, "features_nbytes": 1872}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 13]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "Justin Thomas", "mlflow.source.name": "d:/SYSYTEMS
+  ENGINEERING/YOUTUBE_MLOP_FULL_COUSE/YT-MLOPS-MLFlow/src/autolog.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "8479b0a95effe7467b79592820cf2f39de02d50c"}}'
+source_type: code

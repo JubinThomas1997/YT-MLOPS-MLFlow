@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/179661090e41415998c970e69fc48226/artifacts
+end_time: 1763570392955
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 179661090e41415998c970e69fc48226
+run_name: abrasive-zebra-639
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763570389716
+status: 3
+tags: []
+user_id: Justin Thomas
